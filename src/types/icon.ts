@@ -8,7 +8,11 @@ export type PresetId = 'web-favicon' | 'windows-ico' | 'macos-icns' | 'pwa-mobil
 
 export type PreviewBackdrop = 'checker' | 'light' | 'dark';
 
-export type ActiveSection = 'converter' | 'presets' | 'devices' | 'code';
+export type ActiveSection = 'converter' | 'universal' | 'upscaler' | 'lab' | 'creative';
+
+export type IconSubTab = 'workbench' | 'presets' | 'devices' | 'code';
+
+export type LabSubTool = 'bg-remove' | 'svg-vector' | 'palette' | 'social-kit' | 'watermark-exif';
 
 export interface ConversionSettings {
   preset: PresetId;

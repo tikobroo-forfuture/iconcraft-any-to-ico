@@ -13,10 +13,11 @@ interface HeaderProps {
 }
 
 const NAV_ITEMS: Array<{ id: ActiveSection; label: string }> = [
-  { id: 'converter', label: 'แปลงไฟล์' },
-  { id: 'presets', label: 'ชุดตั้งค่า' },
-  { id: 'devices', label: 'ตัวอย่างอุปกรณ์' },
-  { id: 'code', label: 'โค้ด Favicon' },
+  { id: 'converter', label: 'ไอคอน' },
+  { id: 'universal', label: 'แปลงไฟล์' },
+  { id: 'upscaler', label: 'อัปสเกล' },
+  { id: 'lab', label: 'สตูดิโอภาพ' },
+  { id: 'creative', label: 'AI สไตล์' },
 ];
 
 export function Header({
