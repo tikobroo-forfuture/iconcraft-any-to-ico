@@ -1,0 +1,6 @@
+{
+  "name": "IconCraft — แปลงรูปภาพเป็นไฟล์ไอคอนอัตโนมัติ",
+  "description": "เว็บแอปสำหรับแปลงไฟล์รูปภาพต่างๆ เป็นไฟล์ไอคอน ICO, ICNS, PNG, WebP และ SVG พร้อมปรับขนาดหลายระดับและบีบอัดไฟล์ให้อัตโนมัติ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

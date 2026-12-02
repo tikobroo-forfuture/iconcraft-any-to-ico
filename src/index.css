@@ -1,0 +1,86 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Prompt", "Plus Jakarta Sans", "Noto Sans Thai", system-ui, sans-serif;
+  --font-sans: "Noto Sans Thai", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: #251D1A;
+    background-color: #FFF9ED;
+    color-scheme: light;
+  }
+
+  html.dark {
+    color: #FFF7EB;
+    background-color: #181311;
+    color-scheme: dark;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+
+  button,
+  input,
+  select {
+    font-family: inherit;
+  }
+}
+
+/* Warm retro paper checkerboard surface for inspecting transparent icons */
+.checkerboard-surface {
+  background-color: #FFFFFF;
+  background-image:
+    linear-gradient(45deg, #F3E7D2 25%, transparent 25%),
+    linear-gradient(-45deg, #F3E7D2 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #F3E7D2 75%),
+    linear-gradient(-45deg, transparent 75%, #F3E7D2 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+}
+
+.dark .checkerboard-surface {
+  background-color: #231C19;
+  background-image:
+    linear-gradient(45deg, #322722 25%, transparent 25%),
+    linear-gradient(-45deg, #322722 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #322722 75%),
+    linear-gradient(-45deg, transparent 75%, #322722 75%);
+}
+
+/* Iconic 70s sunlit retro spectrum stripe */
+.retro-stripe-bar {
+  background: linear-gradient(
+    90deg,
+    #E04E26 0%,
+    #E04E26 25%,
+    #F6C445 25%,
+    #F6C445 50%,
+    #1FA6B8 50%,
+    #1FA6B8 75%,
+    #35A875 75%,
+    #35A875 100%
+  );
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
